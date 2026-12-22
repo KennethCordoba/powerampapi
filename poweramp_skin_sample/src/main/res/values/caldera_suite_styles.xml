@@ -2,7 +2,7 @@
 <resources xmlns:android="http://schemas.android.com/apk/res/android">
 
 	<!-- Caldera Hi-Fi Suite palettes are light-weight Poweramp theme overlays. -->
-	<style name="Caldera_HiFi_Vintage" parent="com.maxmpz.audioplayer:style/ActivityTheme_Blackpro_PlainSeekbar_Alt">
+	<style name="Caldera_HiFi_Vintage" parent="com.maxmpz.audioplayer:style/ActivityTheme_Blackpro_PlainSeekbar">
 		<item name="com.maxmpz.audioplayer:TopPlay_scene_playing">@style/Caldera_TopPlay_scene_playing</item>
 		<item name="com.maxmpz.audioplayer:colorBgPrimary">#080807</item>
 		<item name="com.maxmpz.audioplayer:colorBgPrimaryAlpha">#CC17140F</item>
@@ -31,7 +31,7 @@
 		<item name="com.maxmpz.audioplayer:corners_aa_albums">2dp</item>
 	</style>
 
-	<style name="Caldera_Nocturno_Costero" parent="com.maxmpz.audioplayer:style/ActivityTheme_Blackpro_PlainSeekbar_Alt">
+	<style name="Caldera_Nocturno_Costero" parent="com.maxmpz.audioplayer:style/ActivityTheme_Blackpro_PlainSeekbar">
 		<item name="com.maxmpz.audioplayer:TopPlay_scene_playing">@style/Caldera_TopPlay_scene_playing</item>
 		<item name="com.maxmpz.audioplayer:colorBgPrimary">#05080C</item>
 		<item name="com.maxmpz.audioplayer:colorBgPrimaryAlpha">#CC0A131A</item>
@@ -60,7 +60,7 @@
 		<item name="com.maxmpz.audioplayer:corners_aa_albums">8dp</item>
 	</style>
 
-	<style name="Caldera_AMOLED_Salon" parent="com.maxmpz.audioplayer:style/ActivityTheme_Blackpro_PlainSeekbar_Alt">
+	<style name="Caldera_AMOLED_Salon" parent="com.maxmpz.audioplayer:style/ActivityTheme_Blackpro_PlainSeekbar">
 		<item name="com.maxmpz.audioplayer:TopPlay_scene_playing">@style/Caldera_TopPlay_scene_playing</item>
 		<item name="com.maxmpz.audioplayer:colorBgPrimary">#000000</item>
 		<item name="com.maxmpz.audioplayer:colorBgPrimaryAlpha">#CC08090B</item>
@@ -89,7 +89,7 @@
 		<item name="com.maxmpz.audioplayer:corners_aa_albums">4dp</item>
 	</style>
 
-	<style name="Caldera_Warm_Valve" parent="com.maxmpz.audioplayer:style/ActivityTheme_Blackpro_PlainSeekbar_Alt">
+	<style name="Caldera_Warm_Valve" parent="com.maxmpz.audioplayer:style/ActivityTheme_Blackpro_PlainSeekbar">
 		<item name="com.maxmpz.audioplayer:TopPlay_scene_playing">@style/Caldera_TopPlay_scene_playing</item>
 		<item name="com.maxmpz.audioplayer:colorBgPrimary">#090807</item>
 		<item name="com.maxmpz.audioplayer:colorBgPrimaryAlpha">#CC1A120D</item>
