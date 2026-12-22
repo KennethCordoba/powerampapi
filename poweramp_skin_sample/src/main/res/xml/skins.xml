@@ -20,6 +20,38 @@
 		     The <page> tag defines settings sub-page.
 		     Both <category> and <page> tags are ignored prior build 866 (just plain list of options is shown) -->
 		<category name="@string/skin_basic_options">
+			<radio
+				key="caldera_hifi_variant"
+				name="@string/caldera_variant_title"
+				summary="@string/caldera_variant_summary"
+				defaultValue="@style/Caldera_AMOLED_Salon"
+			>
+				<option
+					name="@string/caldera_vintage"
+					icon="@drawable/caldera_icon_vintage"
+					iconTint="none"
+					overlapStyle="@style/Caldera_HiFi_Vintage"
+				/>
+				<option
+					name="@string/caldera_nocturno"
+					icon="@drawable/caldera_icon_nocturno"
+					iconTint="none"
+					overlapStyle="@style/Caldera_Nocturno_Costero"
+				/>
+				<option
+					name="@string/caldera_amoled"
+					icon="@drawable/caldera_icon_amoled"
+					iconTint="none"
+					overlapStyle="@style/Caldera_AMOLED_Salon"
+				/>
+				<option
+					name="@string/caldera_valve"
+					icon="@drawable/caldera_icon_valve"
+					iconTint="none"
+					overlapStyle="@style/Caldera_Warm_Valve"
+				/>
+			</radio>
+
 			<!-- We set floatScale 100 here, meaning 100 = 1.0, 50 = 0.5, 200 = 2.0 -->
 			<seekbar
 				key="searchEditFontSize"
