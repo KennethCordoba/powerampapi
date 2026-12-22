@@ -1,14 +1,20 @@
 <resources>
-	<string name="app_name">Poweramp v3 Skin Sample</string>
+	<string name="app_name">Caldera Hi-Fi Suite</string>
 
 	<string name="start_with_sample_skin">Start Poweramp\nwith Sample Skin</string>
 	<string name="start_with_sample_aaa_skin">Start Poweramp\nwith Sample Skin Alternative Layout</string>
 
 	<string name="installation_ok">Successfully installed</string>
 
-	<string name="skin_sample">Sample Skin</string>
-	<string name="skin_author">Sample Skin Author</string>
-	<string name="skin_sample_description">This is a sample skin</string>
+	<string name="skin_sample">Caldera Hi-Fi Suite</string>
+	<string name="skin_author">Caldera Audio</string>
+	<string name="skin_sample_description">Four dark high-fidelity palettes for Poweramp</string>
+	<string name="caldera_variant_title">Caldera Hi-Fi Suite</string>
+	<string name="caldera_variant_summary">Choose a compact high-contrast player palette</string>
+	<string name="caldera_vintage">Hi-Fi Vintage &amp; Vinilo</string>
+	<string name="caldera_nocturno">Nocturno Costero &amp; Jazz Lounge</string>
+	<string name="caldera_amoled">Salón Hi-Fi AMOLED</string>
+	<string name="caldera_valve">Estudio a Tubos (Warm Valve)</string>
 	<string name="open_theme_settings">Open Theme Settings</string>
 	<string name="skin_sample_dark">Sample Dark Skin</string>
 	<string name="reverify_skin">(Re)verify the skin</string>

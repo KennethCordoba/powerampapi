@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:android="http://schemas.android.com/apk/res/android">
+
+	<!-- Caldera Hi-Fi Suite palettes are light-weight Poweramp theme overlays. -->
+	<style name="Caldera_HiFi_Vintage" parent="com.maxmpz.audioplayer:style/ActivityTheme_Blackpro_PlainSeekbar">
+		<item name="com.maxmpz.audioplayer:TopPlay_scene_playing">@style/Caldera_TopPlay_scene_playing</item>
+		<item name="com.maxmpz.audioplayer:colorBgPrimary">#080807</item>
+		<item name="com.maxmpz.audioplayer:colorBgPrimaryAlpha">#CC17140F</item>
+		<item name="com.maxmpz.audioplayer:colorBgPlayerButton">#E61B1711</item>
+		<item name="com.maxmpz.audioplayer:colorBgInverse">#020202</item>
+		<item name="com.maxmpz.audioplayer:colorAABgColor">#080807</item>
+		<item name="com.maxmpz.audioplayer:colorBgNavbar">#10100E</item>
+		<item name="com.maxmpz.audioplayer:navigationBarBg">#10100E</item>
+		<item name="com.maxmpz.audioplayer:colorStroke">#80694B</item>
+		<item name="com.maxmpz.audioplayer:colorLessContrast">#C8B89D</item>
+		<item name="com.maxmpz.audioplayer:colorIconPrimaryForced">#E8D9BE</item>
+		<item name="com.maxmpz.audioplayer:colorTextDisabled">#8A7D68</item>
+		<item name="com.maxmpz.audioplayer:colorSeekbarBg">#473C2E</item>
+		<item name="com.maxmpz.audioplayer:colorSeekbarProgress">#D18A42</item>
+		<item name="com.maxmpz.audioplayer:colorSeekbarThumb">#F5AE55</item>
+		<item name="com.maxmpz.audioplayer:colorPlayButtonsTint">#F0B35F</item>
+		<item name="com.maxmpz.audioplayer:colorPlayButtonsBg">#171410</item>
+		<item name="com.maxmpz.audioplayer:colorPlayButtonsStroke">#9D6935</item>
+		<item name="com.maxmpz.audioplayer:colorMetaInfo">#B6A58B</item>
+		<item name="com.maxmpz.audioplayer:colorOnAABg">#F4E7D0</item>
+		<item name="com.maxmpz.audioplayer:colorOnAABgLessContrast">#C8B89D</item>
+		<item name="android:colorAccent">#D18A42</item>
+		<item name="android:textColorPrimary">#F4E7D0</item>
+		<item name="com.maxmpz.audioplayer:corners_aa_scene_aa">2dp</item>
+		<item name="com.maxmpz.audioplayer:corners_aa_tracks">2dp</item>
+		<item name="com.maxmpz.audioplayer:corners_aa_albums">2dp</item>
+	</style>
+
+	<style name="Caldera_Nocturno_Costero" parent="com.maxmpz.audioplayer:style/ActivityTheme_Blackpro_PlainSeekbar">
+		<item name="com.maxmpz.audioplayer:TopPlay_scene_playing">@style/Caldera_TopPlay_scene_playing</item>
+		<item name="com.maxmpz.audioplayer:colorBgPrimary">#05080C</item>
+		<item name="com.maxmpz.audioplayer:colorBgPrimaryAlpha">#CC0A131A</item>
+		<item name="com.maxmpz.audioplayer:colorBgPlayerButton">#E60A1219</item>
+		<item name="com.maxmpz.audioplayer:colorBgInverse">#010204</item>
+		<item name="com.maxmpz.audioplayer:colorAABgColor">#05080C</item>
+		<item name="com.maxmpz.audioplayer:colorBgNavbar">#0A1017</item>
+		<item name="com.maxmpz.audioplayer:navigationBarBg">#0A1017</item>
+		<item name="com.maxmpz.audioplayer:colorStroke">#46525B</item>
+		<item name="com.maxmpz.audioplayer:colorLessContrast">#9AAAB6</item>
+		<item name="com.maxmpz.audioplayer:colorIconPrimaryForced">#E6E8E9</item>
+		<item name="com.maxmpz.audioplayer:colorTextDisabled">#70808A</item>
+		<item name="com.maxmpz.audioplayer:colorSeekbarBg">#29343B</item>
+		<item name="com.maxmpz.audioplayer:colorSeekbarProgress">#D2A44F</item>
+		<item name="com.maxmpz.audioplayer:colorSeekbarThumb">#F2C768</item>
+		<item name="com.maxmpz.audioplayer:colorPlayButtonsTint">#DAB86C</item>
+		<item name="com.maxmpz.audioplayer:colorPlayButtonsBg">#0B1117</item>
+		<item name="com.maxmpz.audioplayer:colorPlayButtonsStroke">#61727D</item>
+		<item name="com.maxmpz.audioplayer:colorMetaInfo">#A8B1B5</item>
+		<item name="com.maxmpz.audioplayer:colorOnAABg">#F1E8D6</item>
+		<item name="com.maxmpz.audioplayer:colorOnAABgLessContrast">#B9B5AA</item>
+		<item name="android:colorAccent">#D2A44F</item>
+		<item name="android:textColorPrimary">#E8E9E7</item>
+		<item name="com.maxmpz.audioplayer:corners_aa_scene_aa">8dp</item>
+		<item name="com.maxmpz.audioplayer:corners_aa_tracks">8dp</item>
+		<item name="com.maxmpz.audioplayer:corners_aa_albums">8dp</item>
+	</style>
+
+	<style name="Caldera_AMOLED_Salon" parent="com.maxmpz.audioplayer:style/ActivityTheme_Blackpro_PlainSeekbar">
+		<item name="com.maxmpz.audioplayer:TopPlay_scene_playing">@style/Caldera_TopPlay_scene_playing</item>
+		<item name="com.maxmpz.audioplayer:colorBgPrimary">#000000</item>
+		<item name="com.maxmpz.audioplayer:colorBgPrimaryAlpha">#CC08090B</item>
+		<item name="com.maxmpz.audioplayer:colorBgPlayerButton">#E60A0B0E</item>
+		<item name="com.maxmpz.audioplayer:colorBgInverse">#000000</item>
+		<item name="com.maxmpz.audioplayer:colorAABgColor">#000000</item>
+		<item name="com.maxmpz.audioplayer:colorBgNavbar">#050608</item>
+		<item name="com.maxmpz.audioplayer:navigationBarBg">#050608</item>
+		<item name="com.maxmpz.audioplayer:colorStroke">#30333A</item>
+		<item name="com.maxmpz.audioplayer:colorLessContrast">#A3A8B0</item>
+		<item name="com.maxmpz.audioplayer:colorIconPrimaryForced">#E8EAF0</item>
+		<item name="com.maxmpz.audioplayer:colorTextDisabled">#737985</item>
+		<item name="com.maxmpz.audioplayer:colorSeekbarBg">#242831</item>
+		<item name="com.maxmpz.audioplayer:colorSeekbarProgress">#E8B94E</item>
+		<item name="com.maxmpz.audioplayer:colorSeekbarThumb">#FFD36A</item>
+		<item name="com.maxmpz.audioplayer:colorPlayButtonsTint">#F1C457</item>
+		<item name="com.maxmpz.audioplayer:colorPlayButtonsBg">#08090B</item>
+		<item name="com.maxmpz.audioplayer:colorPlayButtonsStroke">#626772</item>
+		<item name="com.maxmpz.audioplayer:colorMetaInfo">#AEB3BC</item>
+		<item name="com.maxmpz.audioplayer:colorOnAABg">#F6F4EC</item>
+		<item name="com.maxmpz.audioplayer:colorOnAABgLessContrast">#BBC0C8</item>
+		<item name="android:colorAccent">#E8B94E</item>
+		<item name="android:textColorPrimary">#F1F2F4</item>
+		<item name="com.maxmpz.audioplayer:corners_aa_scene_aa">4dp</item>
+		<item name="com.maxmpz.audioplayer:corners_aa_tracks">4dp</item>
+		<item name="com.maxmpz.audioplayer:corners_aa_albums">4dp</item>
+	</style>
+
+	<style name="Caldera_Warm_Valve" parent="com.maxmpz.audioplayer:style/ActivityTheme_Blackpro_PlainSeekbar">
+		<item name="com.maxmpz.audioplayer:TopPlay_scene_playing">@style/Caldera_TopPlay_scene_playing</item>
+		<item name="com.maxmpz.audioplayer:colorBgPrimary">#090807</item>
+		<item name="com.maxmpz.audioplayer:colorBgPrimaryAlpha">#CC1A120D</item>
+		<item name="com.maxmpz.audioplayer:colorBgPlayerButton">#E61C130D</item>
+		<item name="com.maxmpz.audioplayer:colorBgInverse">#030201</item>
+		<item name="com.maxmpz.audioplayer:colorAABgColor">#090807</item>
+		<item name="com.maxmpz.audioplayer:colorBgNavbar">#120D09</item>
+		<item name="com.maxmpz.audioplayer:navigationBarBg">#120D09</item>
+		<item name="com.maxmpz.audioplayer:colorStroke">#77543A</item>
+		<item name="com.maxmpz.audioplayer:colorLessContrast">#C9B59F</item>
+		<item name="com.maxmpz.audioplayer:colorIconPrimaryForced">#F0E0C9</item>
+		<item name="com.maxmpz.audioplayer:colorTextDisabled">#8C7965</item>
+		<item name="com.maxmpz.audioplayer:colorSeekbarBg">#49382B</item>
+		<item name="com.maxmpz.audioplayer:colorSeekbarProgress">#E37B3E</item>
+		<item name="com.maxmpz.audioplayer:colorSeekbarThumb">#FFAA60</item>
+		<item name="com.maxmpz.audioplayer:colorPlayButtonsTint">#F5A15D</item>
+		<item name="com.maxmpz.audioplayer:colorPlayButtonsBg">#19110C</item>
+		<item name="com.maxmpz.audioplayer:colorPlayButtonsStroke">#A2673C</item>
+		<item name="com.maxmpz.audioplayer:colorMetaInfo">#B7A48C</item>
+		<item name="com.maxmpz.audioplayer:colorOnAABg">#F4E5D1</item>
+		<item name="com.maxmpz.audioplayer:colorOnAABgLessContrast">#C9B59F</item>
+		<item name="android:colorAccent">#E37B3E</item>
+		<item name="android:textColorPrimary">#F2E5D2</item>
+		<item name="com.maxmpz.audioplayer:corners_aa_scene_aa">5dp</item>
+		<item name="com.maxmpz.audioplayer:corners_aa_tracks">5dp</item>
+		<item name="com.maxmpz.audioplayer:corners_aa_albums">5dp</item>
+	</style>
+
+	<!-- The outlined master play control gets a little more room, echoing the references' focal dial. -->
+	<style name="Caldera_TopPlay_scene_playing" parent="com.maxmpz.audioplayer:style/TopPlay_scene_playing">
+		<item name="android:layout_width">56dp</item>
+		<item name="android:layout_height">56dp</item>
+		<item name="com.maxmpz.audioplayer:scale">0.82</item>
+	</style>
+</resources>
