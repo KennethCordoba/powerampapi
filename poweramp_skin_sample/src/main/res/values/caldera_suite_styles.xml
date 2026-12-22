@@ -118,6 +118,6 @@
 	<style name="Caldera_TopPlay_scene_playing" parent="com.maxmpz.audioplayer:style/TopPlay_scene_playing">
 		<item name="android:layout_width">56dp</item>
 		<item name="android:layout_height">56dp</item>
-		<item name="scale">0.82</item>
+		<item name="com.maxmpz.audioplayer:scale">0.82</item>
 	</style>
 </resources>
